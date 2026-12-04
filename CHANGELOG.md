@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 1.0.7
 
 * Fix SPM compilation by adding `FlutterFramework` dependency for Flutter 3.44+ compatibility.
