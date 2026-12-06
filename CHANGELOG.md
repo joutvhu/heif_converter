@@ -1,6 +1,7 @@
-## Unreleased
+## 1.1.0
 
-- Require Dart 3.0 or later.
+* Require Dart 3.0 or later.
+* Require Flutter 3.10.0 or later.
 
 ## 1.0.7
 

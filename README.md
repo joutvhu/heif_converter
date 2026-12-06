@@ -12,7 +12,7 @@ Flutter plugin to convert HEIC/HEIF image files to PNG or JPEG format on Android
 
 ## Requirements
 
-- Flutter `>=3.0.0`
+- Flutter `>=3.10.0`
 - Android `minSdk 16`
 - iOS `12.0`
 
@@ -22,7 +22,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  heif_converter: ^1.0.7
+  heif_converter: ^1.1.0
 ```
 
 Then run:
